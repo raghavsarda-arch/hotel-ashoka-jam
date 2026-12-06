@@ -5,10 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contact &amp; Reservations | Hotel Ashoka Jam</title>
 <meta name="description" content="Contact Hotel Ashoka Jam, Jamb (Samudrapur). Call +91 97641 61452, find us on the map or send an enquiry on WhatsApp.">
-<link rel="stylesheet" href="css/style.css?v=3">
+<meta name="theme-color" content="#3d0a14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,500;1,700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
 <header><div class="wrap nav">
   <a class="brand" href="index.html">Hotel <span>Ashoka</span> Jam</a>
   <button class="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
@@ -17,7 +22,7 @@
     <li><a href="index.html#about">About</a></li>
     <li><a href="menu.html">Menu</a></li>
     <li><a href="index.html#gallery">Gallery</a></li>
-    <li><a class="active" href="contact.html">Contact</a></li>
+    <li><a class="cta active" href="contact.html">Reserve a Table</a></li>
   </ul></nav>
 </div></header>
 
@@ -33,7 +38,7 @@
       <table>
         <tr><td>Monday – Sunday</td><td style="text-align:right"><b>7:00 AM – 12:00 AM</b></td></tr>
       </table>
-      <p style="margin-top:10px;font-weight:600" id="openStatus"></p>
+      <p class="status" id="openStatus"></p>
       <p style="margin-top:8px;font-size:.9rem;color:#6b5a50">Reservations accepted. Walk-ins welcome.</p>
     </div>
     <iframe class="map" title="Map: Hotel Ashoka, Jamb" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
@@ -66,12 +71,12 @@
 </main>
 
 <footer><div class="wrap">
-  <h3 style="color:#fff">Hotel Ashoka Jam</h3>
+  <h3>Hotel Ashoka Jam</h3>
   <p data-biz="address"></p>
   <p>📞 <a data-call href="#" data-biz="phone"></a> · 🕖 <span data-biz="hours"></span></p>
   <p class="fnote">© <span id="year"></span> Hotel Ashoka Jam. Website built as a student project (IIMB Website Development course).</p>
 </div></footer>
 <a class="wa" data-wa href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
-<script src="js/site.js?v=2"></script>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>

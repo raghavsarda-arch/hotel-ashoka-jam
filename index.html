@@ -5,11 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hotel Ashoka Jam | Pure Veg Highway Restaurant in Jamb, Samudrapur</title>
 <meta name="description" content="Hotel Ashoka Jam – pure vegetarian highway restaurant on Nagpur–Chandrapur Road, Jamb (Samudrapur). Open 7 AM to 12 AM daily. Famous for Jordar Khana.">
-<link rel="stylesheet" href="css/style.css?v=3">
+<meta property="og:title" content="Hotel Ashoka Jam – Jam ka Jordar Khana">
+<meta property="og:description" content="Pure vegetarian highway restaurant in Jamb, Samudrapur. Open 7 AM – 12 AM daily.">
+<meta name="theme-color" content="#3d0a14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,500;1,700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap nav">
+<div id="progress"></div>
+<header id="top"><div class="wrap nav">
   <a class="brand" href="index.html">Hotel <span>Ashoka</span> Jam</a>
   <button class="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
   <nav><ul>
@@ -17,70 +24,79 @@
     <li><a href="index.html#about">About</a></li>
     <li><a href="menu.html">Menu</a></li>
     <li><a href="index.html#gallery">Gallery</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a class="cta" href="contact.html">Reserve a Table</a></li>
   </ul></nav>
 </div></header>
 
 <main id="main">
 <section class="hero"><div class="wrap">
-  <span class="badge">🌿 100% Pure Vegetarian</span>
-  <h1>Hotel Ashoka Jam</h1>
+  <span class="badge"><i></i> 100% Pure Vegetarian</span>
+  <h1>Hotel <em>Ashoka</em> Jam</h1>
   <p class="tag">Jam ka Jordar Khana</p>
-  <p class="sub">A favourite highway stop on the Nagpur–Chandrapur road in Jamb. Hot, fresh, hearty vegetarian meals served from 7 AM till midnight, every day.</p>
-  <a class="btn" href="menu.html">View Menu</a>
-  <a class="btn alt" href="contact.html">Reserve / Enquire</a>
-  <p style="margin-top:22px;font-weight:600" id="openStatus"></p>
-</div></section>
+  <p class="sub">The favourite highway stop on the Nagpur–Chandrapur road in Jamb. Hot, fresh, hearty vegetarian meals, served from 7 AM till midnight, every day.</p>
+  <div class="hero-btns">
+    <a class="btn" href="menu.html">🍽️ Explore Menu</a>
+    <a class="btn ghost" data-call href="#">📞 Call Now</a>
+  </div>
+  <p class="status" id="openStatus"></p>
+</div>
+<a class="scroll-hint" href="#why" aria-label="Scroll down">⌄</a>
+</section>
 
-<section><div class="wrap">
-  <div class="title reveal"><h2>Why Travellers Stop Here</h2><p>Good food, no fuss, always open</p></div>
+<div class="marquee" aria-hidden="true"><div>
+  <span>Pure Vegetarian</span>✦<span>Open 7 AM – 12 AM</span>✦<span>Jam ka Jordar Khana</span>✦<span>Nagpur–Chandrapur Highway</span>✦<span>Family Friendly</span>✦<span>Reservations Accepted</span>✦
+  <span>Pure Vegetarian</span>✦<span>Open 7 AM – 12 AM</span>✦<span>Jam ka Jordar Khana</span>✦<span>Nagpur–Chandrapur Highway</span>✦<span>Family Friendly</span>✦<span>Reservations Accepted</span>✦
+</div></div>
+
+<section id="why"><div class="wrap">
+  <div class="title reveal"><span class="eyebrow">Why us</span><h2>Why Travellers Stop Here</h2><p>Good food, no fuss, always open</p></div>
   <div class="grid">
     <div class="card reveal"><div class="ico">🥘</div><h3>Jordar Khana</h3><p>Generous portions of North Indian and local favourites, cooked fresh and full of flavour.</p></div>
-    <div class="card reveal"><div class="ico">🕖</div><h3>Open 7 AM – 12 AM</h3><p>Breakfast, lunch, dinner or a late-night chai. We are open every single day.</p></div>
-    <div class="card reveal"><div class="ico">🌿</div><h3>Pure Vegetarian</h3><p>Entirely vegetarian kitchen, so families and everyone can eat with peace of mind.</p></div>
+    <div class="card reveal"><div class="ico">🕖</div><h3>Open 7 AM – 12 AM</h3><p>Breakfast, lunch, dinner or a late-night chai. Open every single day of the week.</p></div>
+    <div class="card reveal"><div class="ico">🌿</div><h3>Pure Vegetarian</h3><p>An entirely vegetarian kitchen, so families and everyone can eat with peace of mind.</p></div>
     <div class="card reveal"><div class="ico">🚗</div><h3>Right on the Highway</h3><p>Easy stop on Nagpur–Chandrapur Road with space for cars, buses and trucks.</p></div>
   </div>
 </div></section>
 
 <section id="about" class="alt-bg"><div class="wrap about">
   <div class="reveal">
-    <div class="title" style="text-align:left;margin-bottom:18px"><h2>About Us</h2></div>
-    <p>Hotel Ashoka is a pure-vegetarian highway restaurant in Jamb, Samudrapur (Wardha district, Maharashtra). Located on the busy Nagpur–Chandrapur road, it has become a go-to stop for travellers, families and locals who want a proper meal at an honest price.</p>
-    <p style="margin-top:12px">With a wide menu, quick counter service and a large dining hall, we keep the plates full and the tea hot, from early morning until midnight.</p>
+    <span class="eyebrow">Our story</span>
+    <h2>A highway legend in Jamb</h2>
+    <p>Hotel Ashoka is a pure-vegetarian highway restaurant in Jamb, Samudrapur (Wardha district, Maharashtra). On the busy Nagpur–Chandrapur road, it has become a go-to stop for travellers, families and locals who want a proper meal at an honest price.</p>
+    <p>Its walls tell the story: framed photographs of famous guests and moments from years of welcoming the road's travellers. With a wide menu, quick counter service and a large dining hall, we keep the plates full and the tea hot from early morning until midnight.</p>
     <div class="stats">
       <div><b>7 AM–12 AM</b>Open daily</div>
-      <div><b>Pure Veg</b>Kitchen</div>
-      <div><b>Budget</b>friendly prices</div>
+      <div><b>100% Veg</b>Kitchen</div>
+      <div><b>Budget</b>Friendly</div>
     </div>
   </div>
-  <div class="pic reveal" aria-hidden="true">🍛</div>
+  <div class="pic reveal"><img src="images/gallery-2.jpg" alt="Wall of framed photographs inside Hotel Ashoka Jam" loading="lazy"></div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="title reveal"><h2>Popular Picks</h2><p>A taste of what is on the menu</p></div>
+  <div class="title reveal"><span class="eyebrow">From the kitchen</span><h2>Popular Picks</h2><p>A taste of what is on the menu</p></div>
   <div class="grid">
     <div class="card reveal"><div class="ico">🍲</div><h3>Dal Tadka &amp; Rice</h3><p>Comforting, smoky and perfect after a long drive.</p></div>
     <div class="card reveal"><div class="ico">🧈</div><h3>Paneer Dishes</h3><p>Paneer butter masala, kadai paneer and more, with fresh rotis and naan.</p></div>
     <div class="card reveal"><div class="ico">🥞</div><h3>Breakfast &amp; Chai</h3><p>Poha, paratha, sandwiches and a hot cup of tea to start the day.</p></div>
   </div>
-  <p style="text-align:center;margin-top:28px"><a class="btn dark" href="menu.html">See the full menu</a></p>
+  <p style="text-align:center;margin-top:36px"><a class="btn dark" href="menu.html">See the full menu →</a></p>
 </div></section>
 
 <section id="gallery" class="alt-bg"><div class="wrap">
-  <div class="title reveal"><h2>Gallery</h2><p>A glimpse of Hotel Ashoka Jam</p></div>
+  <div class="title reveal"><span class="eyebrow">Gallery</span><h2>A Glimpse of Ashoka</h2><p>Tap a photo to view it larger</p></div>
   <div class="gallery reveal">
-    <!-- Add photos named images/gallery-1.jpg ... gallery-6.jpg; they automatically replace the coloured tiles. -->
-    <figure class="g1"><img src="images/gallery-1.jpg" alt="Hotel Ashoka Jam photo 1" loading="lazy" onerror="this.remove()"><figcaption><span>🏠</span>Hotel Ashoka Jam</figcaption></figure>
-    <figure class="g2"><img src="images/gallery-2.jpg" alt="Hotel Ashoka Jam photo 2" loading="lazy" onerror="this.remove()"><figcaption><span>⭐</span>Wall of fame</figcaption></figure>
-    <figure class="g3"><img src="images/gallery-3.jpg" alt="Hotel Ashoka Jam photo 3" loading="lazy" onerror="this.remove()"><figcaption><span>📜</span>Our history</figcaption></figure>
-    <figure class="g4"><img src="images/gallery-4.jpg" alt="Hotel Ashoka Jam photo 4" loading="lazy" onerror="this.remove()"><figcaption><span>🤝</span>Guests &amp; memories</figcaption></figure>
-    <figure class="g5"><img src="images/gallery-5.jpg" alt="Hotel Ashoka Jam photo 5" loading="lazy" onerror="this.remove()"><figcaption><span>🎬</span>Celebrity visitors</figcaption></figure>
-    <figure class="g6"><img src="images/gallery-6.jpg" alt="Hotel Ashoka Jam photo 6" loading="lazy" onerror="this.remove()"><figcaption><span>🌟</span>Famous guests</figcaption></figure>
+    <figure class="g1"><img src="images/gallery-1.jpg" alt="Hotel Ashoka Jam signboard and photo wall" loading="lazy" onerror="this.remove()"><figcaption><span>🏠</span>Hotel Ashoka Jam</figcaption></figure>
+    <figure class="g2"><img src="images/gallery-2.jpg" alt="Wall of fame, framed photos" loading="lazy" onerror="this.remove()"><figcaption><span>⭐</span>Wall of fame</figcaption></figure>
+    <figure class="g3"><img src="images/gallery-3.jpg" alt="History wall with historic photographs" loading="lazy" onerror="this.remove()"><figcaption><span>📜</span>Our history</figcaption></figure>
+    <figure class="g4"><img src="images/gallery-4.jpg" alt="Collage of guest photographs" loading="lazy" onerror="this.remove()"><figcaption><span>🤝</span>Guests &amp; memories</figcaption></figure>
+    <figure class="g5"><img src="images/gallery-5.jpg" alt="Framed photographs of well-known visitors" loading="lazy" onerror="this.remove()"><figcaption><span>🎬</span>Celebrity visitors</figcaption></figure>
+    <figure class="g6"><img src="images/gallery-6.jpg" alt="More framed photographs of visitors" loading="lazy" onerror="this.remove()"><figcaption><span>🌟</span>Famous guests</figcaption></figure>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="title reveal"><h2>What Travellers Say</h2><p>Sample testimonials: replace with real reviews</p></div>
+  <div class="title reveal"><span class="eyebrow">Reviews</span><h2>What Travellers Say</h2><p>Sample testimonials: replace with real reviews</p></div>
   <div class="grid">
     <div class="card quote reveal"><div class="stars">★★★★★</div>“Perfect stop on the way to Nagpur. Food was hot and the portions were big.”<small>— Traveller</small></div>
     <div class="card quote reveal"><div class="stars">★★★★★</div>“Great for families. Pure veg and very affordable.”<small>— Family guest</small></div>
@@ -88,21 +104,22 @@
   </div>
 </div></section>
 
-<section class="alt-bg" style="text-align:center"><div class="wrap reveal">
-  <h2 style="color:var(--maroon);font-size:2rem">Hungry? We're open right now.</h2>
-  <p style="margin:10px 0 22px">Call us or send a message on WhatsApp.</p>
-  <a class="btn dark" data-call href="#">📞 <span data-biz="phone"></span></a>
-  <a class="btn" data-wa href="#" target="_blank" rel="noopener" style="margin-left:10px">WhatsApp</a>
+<section class="cta-band"><div class="wrap reveal">
+  <h2>Hungry? We're open right now.</h2>
+  <p>Call us or send a message on WhatsApp. Walk-ins always welcome.</p>
+  <a class="btn" data-call href="#">📞 <span data-biz="phone"></span></a>
+  <a class="btn ghost" data-wa href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-  <h3 style="color:#fff">Hotel Ashoka Jam</h3>
+  <h3>Hotel Ashoka Jam</h3>
   <p data-biz="address"></p>
-  <p>📞 <a data-call href="#" data-biz="phone"></a> · 🕖 <span data-biz="hours"></span></p>
+  <p style="margin-top:6px">📞 <a data-call href="#" data-biz="phone"></a> · 🕖 <span data-biz="hours"></span></p>
   <p class="fnote">© <span id="year"></span> Hotel Ashoka Jam. Website built as a student project (IIMB Website Development course).</p>
 </div></footer>
 <a class="wa" data-wa href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
-<script src="js/site.js?v=2"></script>
+<div id="lightbox" role="dialog" aria-label="Photo viewer"><div><img alt=""><p></p></div></div>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>

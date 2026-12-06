@@ -33,7 +33,7 @@ if (st) {
   const h = new Date().getHours(); // open 7:00 to 24:00
   const open = h >= 7;
   st.textContent = open ? "● Open now (until 12 AM)" : "● Closed now (opens 7 AM)";
-  st.style.color = open ? "#2e7d32" : "#c0392b";
+  st.style.color = open ? "#7CFC9A" : "#ff8a80";
 }
 
 /* menu filter + search */
@@ -71,4 +71,27 @@ if (form) {
     form.reset();
   });
   const dt = form.querySelector('input[type=date]'); if (dt) dt.min = new Date().toISOString().split("T")[0];
+}
+
+/* sticky header style + scroll progress */
+const hdr = document.querySelector("header"), bar = document.getElementById("progress");
+const onScroll = () => {
+  const y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  hdr && hdr.classList.toggle("solid", y > 40);
+  if (bar) bar.style.width = (max > 0 ? y / max * 100 : 0) + "%";
+};
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+if (!document.querySelector(".hero")) hdr && hdr.classList.add("solid");
+
+/* gallery lightbox */
+const lb = document.getElementById("lightbox");
+if (lb) {
+  document.querySelectorAll(".gallery figure").forEach(f => f.addEventListener("click", () => {
+    const img = f.querySelector("img"); if (!img) return;
+    lb.querySelector("img").src = img.src; lb.querySelector("img").alt = img.alt;
+    lb.querySelector("p").textContent = f.querySelector("figcaption").textContent.trim();
+    lb.classList.add("open");
+  }));
+  lb.addEventListener("click", () => lb.classList.remove("open"));
+  addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("open"); });
 }
