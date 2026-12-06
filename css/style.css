@@ -92,3 +92,5 @@ footer a{color:var(--gold)}
  .row2{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+.item h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.price{color:var(--green);font-family:system-ui,sans-serif;white-space:nowrap}
